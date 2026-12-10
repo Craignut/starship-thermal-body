@@ -29,9 +29,13 @@ This repository holds the public study set for the Sodium Chill Hull, an indepen
 
 - Rev 1.0 (8 December 2026): first public release of all five studies, based on Master Record Rev 2.22.
 - Rev 1.1 (10 December 2026): adds Study 6, leeward bank polish vs windward tile hours (Rev 0.1, all rates ASSUMED).
+- Rev 1.2 (10 Dec 2026): added the Study 6 result note (thermal coating / polished bank back). No study files changed.
 
 **Craig, engineer** · Independent concept. Not affiliated with SpaceX.
 
 ## Latest update
 
 Kármán's Tidbit (10 December 2026): Moving forward with our work, Sodium Chill Hull is now six short studies, every number labelled PUBLISHED, DERIVED or ASSUMED. Study 6 weighs hull polish hours against tile hours. [Posted on X](https://x.com/i/status/2130941061258174745)
+
+## Study 6 result: thermal coating (10 December 2026)
+Study 6 finds that a routine polish of the leeward bank's polished back (48–72 h, ASSUMED) is a third to a half of the ~146 h windward tile job (DERIVED). A full re-polish (156–396 h, ASSUMED) is not; it sits in the tile range, so it must stay rare. All polish and labour rates are ASSUMED; no published polish or Starship tile-replacement time exists. Has anyone timed polishing large steel panels? See [Study 6](SCHT_06_Polish_Rev0.1.pdf).
