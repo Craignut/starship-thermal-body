@@ -8,7 +8,7 @@ This repository holds the public study set for the Sodium Chill Hull, an indepen
 
 > **No item in this design is locked without Craig Hoenderop's explicit sign-off.**
 
-## Studies (Study Rev 1.0, first public release, 8 December 2026)
+## Studies (Studies 1–5 Rev 1.0, 8 December 2026; Study 6 Rev 0.1, 10 December 2026)
 
 | # | Study | File | What it covers |
 |---|-------|------|----------------|
@@ -17,6 +17,7 @@ This repository holds the public study set for the Sodium Chill Hull, an indepen
 | 3 | Tube boiling and vapour transport | [SCHT_03_TubeBoilingVapour_Rev1.0.pdf](SCHT_03_TubeBoilingVapour_Rev1.0.pdf) | Noyes–Lurie wall-boiling margins, low-pressure bumping risk (coupon test), fix (a) two-end vapour exit, sourced vapour viscosity, 816–837 °C at 1.33×, 8.7 mm reserve bore |
 | 4 | Counterflow entrainment and liquid return | [SCHT_04_LiquidReturn_Rev1.0.pdf](SCHT_04_LiquidReturn_Rev1.0.pdf) | Shared-bore return fails by 7–500×, less-is-more ladder, 20 external return lines (20 mm ID, +0.14 t), margins, open gaps |
 | 5 | Cold-fit with the 10 mm board | [SCHT_05_ColdFit_Rev1.0.pdf](SCHT_05_ColdFit_Rev1.0.pdf) | Install gap ≥ about 21 mm, ≥ 10 mm cold leftover, about 75 mm hot leftover, remaining material-data gaps |
+| 6 | Leeward bank polish vs windward tile hours | [SCHT_06_Polish_Rev0.1.pdf](SCHT_06_Polish_Rev0.1.pdf) | Study Rev 0.1 (10 Dec 2026), all rates ASSUMED: polish inspection about 36 h, inspection plus 10% touch-up about 48–72 h, full re-polish about 156–396 h, against Sodium Chill Hull tile hours about 146 h mid (band about 24–485 h); access to the bank back open |
 
 ## Revision policy
 
@@ -27,5 +28,6 @@ This repository holds the public study set for the Sodium Chill Hull, an indepen
 ## Revision history
 
 - Rev 1.0 (8 December 2026): first public release of all five studies, based on Master Record Rev 2.22.
+- Rev 1.1 (10 December 2026): adds Study 6, leeward bank polish vs windward tile hours (Rev 0.1, all rates ASSUMED).
 
 **Craig, engineer** · Independent concept. Not affiliated with SpaceX.
