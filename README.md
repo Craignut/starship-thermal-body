@@ -31,3 +31,7 @@ This repository holds the public study set for the Sodium Chill Hull, an indepen
 - Rev 1.1 (10 December 2026): adds Study 6, leeward bank polish vs windward tile hours (Rev 0.1, all rates ASSUMED).
 
 **Craig, engineer** · Independent concept. Not affiliated with SpaceX.
+
+## Latest update
+
+Kármán's Tidbit (10 December 2026): Moving forward with our work, Sodium Chill Hull is now six short studies, every number labelled PUBLISHED, DERIVED or ASSUMED. Study 6 weighs hull polish hours against tile hours. [Posted on X](https://x.com/i/status/2130941061258174745)
